@@ -20,9 +20,9 @@
       },
       "NUnit": {
         "type": "Direct",
-        "requested": "[4.3.2, )",
-        "resolved": "4.3.2",
-        "contentHash": "puVXayXNmEu7MFQSUswGmUjOy3M3baprMbkLl5PAutpeDoGTr+jPv33qAYsqxywi2wJCq8l/O3EhHoLulPE1iQ=="
+        "requested": "[5.1.0, )",
+        "resolved": "5.1.0",
+        "contentHash": "a9R9lTEDozHuM6eMUiBglZ0uSImFSpACXqk2JEC5YmXnhRFrRnDutDdczh3PGdxSya9g/TW+nDT2Fk7QHeCfRg=="
       },
       "NUnit.Analyzers": {
         "type": "Direct",
